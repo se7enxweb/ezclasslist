@@ -1,8 +1,8 @@
 {
     "name": "informaticatrentina/ezclasslist",
-    "version": "1.0",
+    "version": "1.1",
     "description": "ezClassList (COPY)",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "authors": [
         {
             "name": "Informatica Trentina SpA",
@@ -19,6 +19,7 @@
 		"ezsystems/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "deprecated" },
         "ezpublish-legacy-extension-name": "ezclasslist"
     }
 }

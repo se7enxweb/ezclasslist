@@ -30,6 +30,7 @@ class ezclasslistsInfo
     {
         return array( 'Name' => "<a href=\"http://projects.ez.no/ezclasslists\">eZ Class lists</a> extension",
                       'Version' => "1.1",
+                      'Official status' => "Deprecated",
                       'Copyright' => "Copyright (C) 1999-2009 Damien POBEL",
                       'License' => "GNU General Public License v2.0"
                       );

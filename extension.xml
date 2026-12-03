@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>Damien Pobel ezclasslist Extension</name>
-        <version>1.0</version>
+        <version>1.1</version>
+        <status>deprecated</status>
         <copyright>Copyright © 2012 Damien Pobel</copyright>
         <license>GNU General Public License v2.0</license>
     </metadata>
